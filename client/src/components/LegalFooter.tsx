@@ -1,8 +1,13 @@
+import SiteCredit from "@/components/SiteCredit";
+
 export default function LegalFooter() {
   return (
     <footer className="border-t border-white/15 bg-[#173226] px-5 py-6 text-[#c5d9cd]">
       <div className="mx-auto flex max-w-[1280px] flex-wrap items-center justify-between gap-4 text-xs">
-        <span>© {new Date().getFullYear()} CallCare BPO</span>
+        <div className="flex flex-col gap-1.5">
+          <span>© {new Date().getFullYear()} CallCare BPO</span>
+          <SiteCredit />
+        </div>
         <nav
           aria-label="Footer navigation"
           className="flex flex-wrap gap-x-6 gap-y-3"
